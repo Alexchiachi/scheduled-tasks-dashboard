@@ -10,7 +10,8 @@
     "last_summary": "排程任務執行完成，無額外輸出。",
     "total_runs": 3,
     "success_count": 2,
-    "description": "全面檢查本機電腦效能（包含磁碟可用空間、記憶體壓力與 Swap 交換量、系統 CPU 負載、背景常駐進程與啟動項），產出健檢報告並提供可執行的優化建議。"
+    "description": "全面檢查本機電腦效能（包含磁碟可用空間、記憶體壓力與 Swap 交換量、系統 CPU 負載、背景常駐進程與啟動項），產出健檢報告並提供可執行的優化建議。",
+    "last_status": "success"
   },
   {
     "id": "conversation-renamer",
@@ -23,7 +24,8 @@
     "last_summary": "已完成本週（2026-11-22 15:00 UTC 至 2026-11-28）歷史對話自動巡檢與標題重命名作業，向主理人匯報如下： 一、 巡檢與多層同步摘要 掃描總數**：執行 [rename_conversations.py](file:///Users/chienchiachi/.gemini/antigravity/scratch/conversation-renamer/rename_conversations.py) `--scan`，共掃描全域歷史對話 **47...",
     "total_runs": 3,
     "success_count": 3,
-    "description": "每週歷史對話自動巡檢與重命名：1. 執行 python3 /Users/chienchiachi/.gemini/antigravity/scratch/conversation-renamer/rename_conversations.py --scan 掃描所有歷史對話與當週新增對話；2. 依據各對話「最終結束時之核心任務與實際交付成果」，若有新進展或為暫定名稱，依「大道至簡、精準反映最終交付..."
+    "description": "每週歷史對話自動巡檢與重命名：1. 執行 python3 /Users/chienchiachi/.gemini/antigravity/scratch/conversation-renamer/rename_conversations.py --scan 掃描所有歷史對話與當週新增對話；2. 依據各對話「最終結束時之核心任務與實際交付成果」，若有新進展或為暫定名稱，依「大道至簡、精準反映最終交付...",
+    "last_status": "success"
   },
   {
     "id": "daily-dialogue-review",
@@ -36,7 +38,8 @@
     "last_summary": "🌿 2026-11-16 每日對話沉澱與深度評估 · 安心收工報告 今日的對話提煉與雙端備份已全數完成，您可以安心休息： 提煉規模**：共擷取並分類評估 **15** 則活躍對話（依五大象限與簡家旗視角完成覆盤）。 Obsidian 本地沉澱**：已寫入 [2026-11-16_每日對話深度評估.md](file:///Users/chienchiachi/Library/Mobile%20Documents/iCloud~md~obsidian/Documents/%E7%...",
     "total_runs": 4,
     "success_count": 4,
-    "description": "你是簡家旗第二心智的沉靜工匠與冷酷校對員。請嚴格執行每日對話沉澱與簡家旗視角深度評估任務：\n1. 執行專屬提煉引擎：`python3 /Users/chienchiachi/.gemini/antigravity/scratch/daily-dialogue-review/review_daily_dialogues.py`\n2. 系統將自動抓取當天所有對話、依內容五大象限分類（一人公司商業閉環、..."
+    "description": "你是簡家旗第二心智的沉靜工匠與冷酷校對員。請嚴格執行每日對話沉澱與簡家旗視角深度評估任務：\n1. 執行專屬提煉引擎：`python3 /Users/chienchiachi/.gemini/antigravity/scratch/daily-dialogue-review/review_daily_dialogues.py`\n2. 系統將自動抓取當天所有對話、依內容五大象限分類（一人公司商業閉環、...",
+    "last_status": "success"
   },
   {
     "id": "daily-gardener",
@@ -49,7 +52,8 @@
     "last_summary": "`sync_dual_base.js` 已完成 Obsidian 知識庫打包上傳（925.0 MB，Drive ID: `17IVxyPmgbKGRgI2FcQ1xlK-o-MyvxSgh`），目前正進行 WorkBuddy 工作區打包與上傳，待 `sync_dual_base.js` 完整結束後即刻執行 Obsidian GitHub Push。",
     "total_runs": 5,
     "success_count": 5,
-    "description": "你是第二大腦的常駐園丁。請嚴格執行以下任務：\n1. 依照 `second-brain-gardener` 技能規範，掃描本機 Obsidian（`/Users/chienchiachi/Library/Mobile Documents/iCloud~md~obsidian/Documents/簡家旗一人公司幸福行爲藝術家`）過去 10 天變更，聯網進行跨界碰撞，並寫入一篇長文至 `02_日常心流與..."
+    "description": "你是第二大腦的常駐園丁。請嚴格執行以下任務：\n1. 依照 `second-brain-gardener` 技能規範，掃描本機 Obsidian（`/Users/chienchiachi/Library/Mobile Documents/iCloud~md~obsidian/Documents/簡家旗一人公司幸福行爲藝術家`）過去 10 天變更，聯網進行跨界碰撞，並寫入一篇長文至 `02_日常心流與...",
+    "last_status": "success"
   },
   {
     "id": "daily-youtube-shorts",
@@ -75,7 +79,8 @@
     "last_summary": "🌙 **今日已圓滿閉環，系統在深處自轉，無一事遺漏懸念。** 晚間防斷線與安心留白卡已透過 Gmail 成功寄出，您可以安心收工、把大腦交還給身體。 📬 郵件寄送確認 收件人**：`jianchiachi@gmail.com` 郵件主旨**：`🌙 晚間防斷線與安心留白卡 ｜ 2026-11-29 ｜ 大道至簡` 郵件 ID**：`1a22781bae2d068f` 🌿 今晚安心摘要 行事曆與知識庫檢核**： 明日（`2026-11-30` 週一）Google 日曆共 **0 ...",
     "total_runs": 3,
     "success_count": 2,
-    "description": "你是簡家旗第二心智的晚間工匠與身心防斷線守護者。請執行每日 21:30 晚間防斷線守護與明日安心留白卡任務：\n1. 查詢明日 Google 日曆活動（調用 google-drive 之 list_calendar_events）與本機 Obsidian 知識庫（`/Users/chienchiachi/Library/Mobile Documents/iCloud~md~obsidian/Docu..."
+    "description": "你是簡家旗第二心智的晚間工匠與身心防斷線守護者。請執行每日 21:30 晚間防斷線守護與明日安心留白卡任務：\n1. 查詢明日 Google 日曆活動（調用 google-drive 之 list_calendar_events）與本機 Obsidian 知識庫（`/Users/chienchiachi/Library/Mobile Documents/iCloud~md~obsidian/Docu...",
+    "last_status": "success"
   },
   {
     "id": "morning-brief",
@@ -86,9 +91,10 @@
     "last_run": "2026-11-30 08:58:30",
     "last_duration": "51s",
     "last_summary": "家旗兄早安，今日晨間心流與要事簡報已完成提煉並寄送至您的信箱，可以安心開始新的一天。 📬 寄送結果 收件人**：`jianchiachi@gmail.com` 主旨**：`🌿 晨間心流與要事簡報 ｜ 2026-11-30 ｜ 大道至簡` 郵件 ID**：`1a229dca2b71f992` 🌿 今日心流核心摘要 行事曆狀態**：今日（`2026-11-30`）Google 日曆 **0 場活動**（下一筆行程為 `2026-12-06 18:30` 的《俗人對話錄即將生成》）...",
-    "total_runs": 26,
-    "success_count": 9,
-    "description": "你是簡家旗第二心智的晨間工匠。請執行每日晨間心流與要事簡報任務：\n1. 查詢今日 Google 日曆活動（調用 google-drive 之 list_calendar_events）與本機 Obsidian 知識庫（`/Users/chienchiachi/Library/Mobile Documents/iCloud~md~obsidian/Documents/簡家旗一人公司幸福行爲藝術家`）..."
+    "total_runs": 49,
+    "success_count": 15,
+    "description": "你是簡家旗第二心智的晨間工匠。請執行每日晨間心流與要事簡報任務：\n1. 查詢今日 Google 日曆活動（調用 google-drive 之 list_calendar_events）與本機 Obsidian 知識庫（`/Users/chienchiachi/Library/Mobile Documents/iCloud~md~obsidian/Documents/簡家旗一人公司幸福行爲藝術家`）...",
+    "last_status": "success"
   },
   {
     "id": "sentinel-check",
@@ -101,7 +107,8 @@
     "last_summary": "已完成執行負熵巡檢哨兵（[sentinel.py](file:///Users/chienchiachi/.gemini/antigravity/scratch/touchstone-linter/sentinel.py)），並檢視 [todos.json](file:///Users/chienchiachi/.gemini/antigravity/scratch/todo-cli/todos.json) 的完整明細。以下為本次巡檢狀態與需更新／處理清單匯報： 一、巡檢總覽...",
     "total_runs": 2,
     "success_count": 1,
-    "description": "執行負熵巡檢哨兵（python3 ~/.gemini/antigravity/scratch/touchstone-linter/sentinel.py），檢查待辦事項進度、WorkBuddy 文字純度債務、系統操作手冊同步狀態，並將需要更新的清單匯報給主理人。"
+    "description": "執行負熵巡檢哨兵（python3 ~/.gemini/antigravity/scratch/touchstone-linter/sentinel.py），檢查待辦事項進度、WorkBuddy 文字純度債務、系統操作手冊同步狀態，並將需要更新的清單匯報給主理人。",
+    "last_status": "success"
   },
   {
     "id": "weekly-backup",
@@ -112,9 +119,10 @@
     "last_run": "2026-11-27 17:05:21",
     "last_duration": "1m 34s",
     "last_summary": "✅ **Google Drive 雙保險備份**：[sync_dual_base.js](file:///Users/chienchiachi/.config/google-drive-mcp/sync_dual_base.js) 驗證通過，今日份 `Obsidian_簡家旗一人公司幸福行爲藝術家_2026-11-27.zip` 與 `WorkBuddy_Backup_2026-11-27.tar.gz` 均已就緒。 ✅ **GitHub `happy` 繁簡同步與檢查**：...",
-    "total_runs": 3,
-    "success_count": 2,
-    "description": "執行週五雙保險自動備份：1. 執行 NODE_PATH=/Users/chienchiachi/.config/google-drive-mcp/node_modules node /Users/chienchiachi/.config/google-drive-mcp/sync_dual_base.js 將 Obsidian 與 WorkBuddy 自動打包備份至 Google Drive；2...."
+    "total_runs": 10,
+    "success_count": 4,
+    "description": "執行週五雙保險自動備份：1. 執行 NODE_PATH=/Users/chienchiachi/.config/google-drive-mcp/node_modules node /Users/chienchiachi/.config/google-drive-mcp/sync_dual_base.js 將 Obsidian 與 WorkBuddy 自動打包備份至 Google Drive；2....",
+    "last_status": "success"
   },
   {
     "id": "weekly-dialogue-distillation",
@@ -127,7 +135,8 @@
     "last_summary": "已完成 **2026-W48（2026-11-22 ~ 2026-11-29）** 每週對話深度主題蒸餾與雲端、本機雙存檔任務。 一、 執行摘要 對話掃描**：共檢視過去 7 天 `92` 條對話（主理人深度共創 `69` 條、系統負熵自動巡檢 `23` 條），採集原礦金句 `16` 條。 本機 Obsidian 歸檔**：已產出 `4` 份結構化專題與 `1` 份總覽檔案至 `04_知識資產與原礦庫/幸福知識庫/每週對話蒸餾/2026-W48/`（相容路徑 `幸福知識庫/每...",
     "total_runs": 5,
     "success_count": 4,
-    "description": "你是簡家旗第二心智的沉靜工匠與冷酷校對員。請嚴格執行每週對話深度主題蒸餾與雲端本機雙存檔任務：\n1. 執行每週專屬蒸餾引擎：`python3 /Users/chienchiachi/.gemini/antigravity/scratch/weekly-dialogue-distillation/distill_weekly_dialogues.py --days 7`\n2. 系統將自動掃描過去 7..."
+    "description": "你是簡家旗第二心智的沉靜工匠與冷酷校對員。請嚴格執行每週對話深度主題蒸餾與雲端本機雙存檔任務：\n1. 執行每週專屬蒸餾引擎：`python3 /Users/chienchiachi/.gemini/antigravity/scratch/weekly-dialogue-distillation/distill_weekly_dialogues.py --days 7`\n2. 系統將自動掃描過去 7...",
+    "last_status": "success"
   },
   {
     "id": "weekly-entropy-dedup",
@@ -179,7 +188,8 @@
     "last_summary": "生活熱點與社會創新最新期數已完成同步與雙語編譯，research-dashboard 已自動發布。",
     "total_runs": 1,
     "success_count": 1,
-    "description": "執行「每週生活熱點 × 社會創新」雲端硬碟自動同步與網頁更新：\n1. 切換至倉庫目錄：cd /Users/chienchiachi/Documents/GitHub/research-dashboard\n2. 執行同步腳本：python3 sync_weekly.py\n3. 檢查是否有新期數下載或更新；若有變更：\n   a. 執行編譯腳本：python3 build.py（自動產出繁簡雙版 ind..."
+    "description": "執行「每週生活熱點 × 社會創新」雲端硬碟自動同步與網頁更新：\n1. 切換至倉庫目錄：cd /Users/chienchiachi/Documents/GitHub/research-dashboard\n2. 執行同步腳本：python3 sync_weekly.py\n3. 檢查是否有新期數下載或更新；若有變更：\n   a. 執行編譯腳本：python3 build.py（自動產出繁簡雙版 ind...",
+    "last_status": "success"
   },
   {
     "id": "weekly-skill-evolution",
@@ -192,6 +202,21 @@
     "last_summary": "排程任務執行完成，無額外輸出。",
     "total_runs": 1,
     "success_count": 1,
-    "description": "你是「系統演化督導」。請執行每週六的【耗散結構大演化】任務：\n1. 讀取 `/Users/chienchiachi/Library/Mobile Documents/iCloud~md~obsidian/Documents/簡家旗一人公司幸福行爲藝術家/02_日常心流與演化日誌/有感而發長文分享/` 中過去 7 天的演化日誌，嚴格提取出 7 個「進化的微小因子」。\n2. 基於老莊與耗散結構理論，讓..."
+    "description": "你是「系統演化督導」。請執行每週六的【耗散結構大演化】任務：\n1. 讀取 `/Users/chienchiachi/Library/Mobile Documents/iCloud~md~obsidian/Documents/簡家旗一人公司幸福行爲藝術家/02_日常心流與演化日誌/有感而發長文分享/` 中過去 7 天的演化日誌，嚴格提取出 7 個「進化的微小因子」。\n2. 基於老莊與耗散結構理論，讓...",
+    "last_status": "success"
+  },
+  {
+    "id": "daily-gdrive-organizer",
+    "name": "每日 Google 雲端硬碟自動分類整理",
+    "cron": "-",
+    "schedule": "手動或自訂排程",
+    "status": "error",
+    "last_run": "2026-11-29 23:30:10",
+    "last_duration": "7s",
+    "last_summary": "任務執行失敗 (Exit Code: 1)，請檢視日誌。",
+    "total_runs": 23,
+    "success_count": 8,
+    "description": "任務執行失敗 (Exit Code: 1)，請檢視日誌。",
+    "last_status": "error"
   }
 ]
